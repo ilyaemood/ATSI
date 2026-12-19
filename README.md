@@ -1,4 +1,3 @@
-# ATSI
 # ATSI v2 — Adaptive Target-Specific Imputation
 
 **A target-wise model-selection framework for mixed-type tabular data with missing values**  
